@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Galeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍔 Sabor Familiar</h1>
+<p>O sabor que reúne a família!</p>
+    </header>
+
+<section class="perfil">
+
+    <div class="foto-perfil">
+    <img src="logo.png" alt="Logo Sabor Familiar">
+</div>
+
+    <div class="informacoes-perfil">
+        <h2>@sabor_familiar</h2>
+
+        <p>🍔 Restaurante Sabor Familiar</p>
+
+        <p>O sabor que reúne a família!</p>
+
+        <div class="estatisticas">
+            <span><strong id="totalPublicacoes">0</strong> publicações</span>
+            <span><strong>100%</strong> sabor familiar</span>
+        </div>
+    </div>
+
+</section>
+
+    <main>
+
+        <section class="adicionar">
+            <h2>Nova publicação</h2>
+
+            <input type="file" id="foto" accept="image/*">
+
+            <input 
+                type="text" 
+                id="legenda" 
+                placeholder="Escreva uma legenda..."
+            >
+
+            <button onclick="adicionarFoto()">
+                Publicar foto
+            </button>
+        </section>
+
+        <h2>Galeria de fotos</h2>
+
+        <section id="galeria" class="galeria">
+            <!-- As fotos aparecerão aqui -->
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
